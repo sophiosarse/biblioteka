@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Posts Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Search Posts</h1>
+
+<div class="controls">
+    <input type="number" id="postId" placeholder="Enter Post ID (1-100)" min="1" max="100">
+    <button id="getPostBtn">View Post</button>
+    <button id="getAllBtn">All Posts</button>
+</div>
+
+<div id="loading">Loading...</div>
+<div id="message" class="message"></div>
+
+<div id="posts-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
